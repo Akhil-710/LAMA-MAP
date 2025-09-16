@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumtek Monastery - Sikkim's Sacred Heritage</title>
+    <link rel="stylesheet" href="pemayangtse.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <button class="back-btn" onclick="history.back()">
+                <span class="arrow">←</span> Back
+            </button>
+            <h1 class="main-title">Pemayangtse Monastery</h1>
+        </header>
+
+        <div class="controls-section">
+            <button class="play-pause-btn" id="playPauseBtn" onclick="togglePlayPause()">
+                ▶
+            </button>
+            
+            <div class="menu-container">
+                <button class="menu-btn" id="menuBtn" onclick="toggleMenu()">
+                    ⋯
+                </button>
+                <div class="menu-dropdown" id="menuDropdown">
+                    <div class="menu-item active" onclick="selectLanguage('english')">English</div>
+                    <div class="menu-item" onclick="selectLanguage('hindi')">हिन्दी</div>
+                    <div class="menu-item" onclick="selectLanguage('nepali')">नेपाली</div>
+                    <div class="menu-item" onclick="selectLanguage('bhutia')">བོད་སྐད</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="monastery-hero">
+            <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Rumtek Monastery">
+            <div class="hero-overlay">
+                <h1 class="hero-title">Rumtek Monastery</h1>
+                <p class="hero-subtitle">Dharma Chakra Centre - The Seat of the Karma Kagyu Lineage</p>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <div class="main-content">
+                <h2 class="content-title">About Rumtek Monastery</h2>
+                <p class="content-text" id="mainContent">
+                    Rumtek Monastery, also known as the Dharma Chakra Centre, is one of the most significant monasteries in Sikkim and a cornerstone of Tibetan Buddhism. Located approximately 24 kilometers from Gangtok, this magnificent monastery serves as the main seat of the Karma Kagyu lineage, one of the four major schools of Tibetan Buddhism.
+                </p>
+                <p class="content-text" id="secondaryContent">
+                    Built in the 1960s by the 16th Karmapa, Rangjung Rigpe Dorje, Rumtek was constructed as a replica of the original Tsurphu Monastery in Tibet. The monastery houses some of the most sacred Buddhist relics and artifacts, including the Golden Stupa containing the remains of the 16th Karmapa.
+                </p>
+                <p class="content-text" id="architectureContent">
+                    The architecture of Rumtek Monastery is a perfect blend of traditional Tibetan and modern construction techniques. The main temple, known as the Golden Stupa, is adorned with intricate paintings, sculptures, and tapestries that represent various aspects of Buddhist philosophy and the Karma Kagyu tradition.
+                </p>
+                <p class="content-text" id="modernContent">
+                    Today, Rumtek continues to be a center of learning and spiritual practice, attracting pilgrims and scholars from around the world. The monastery plays a crucial role in preserving Tibetan Buddhist culture and traditions while adapting to the modern world.
+                </p>
+            </div>
+
+            <div class="sidebar">
+                <div class="info-card">
+                    <h3>Quick Information</h3>
+                    <div class="info-item">
+                        <span class="info-label">Location</span>
+                        <span class="info-value">East Sikkim</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Distance from Gangtok</span>
+                        <span class="info-value">24 km</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Established</span>
+                        <span class="info-value">1960s</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">School</span>
+                        <span class="info-value">Karma Kagyu</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Altitude</span>
+                        <span class="info-value">1,580 meters</span>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3>Visiting Hours</h3>
+                    <div class="info-item">
+                        <span class="info-label">Morning</span>
+                        <span class="info-value">6:00 AM - 12:00 PM</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Evening</span>
+                        <span class="info-value">2:00 PM - 6:00 PM</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Best Time</span>
+                        <span class="info-value">Oct - May</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-section">
+            <h2 class="gallery-title">Photo Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Rumtek Monastery Exterior">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Golden Stupa">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Interior Prayer Hall">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Mountain View">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="rumtek.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monasteries - Sikkim's Sacred Heritage</title>
+    <link rel="stylesheet" href="all_monastries.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <button class="back-btn" onclick="history.back()">
+                <span class="arrow">←</span> Back
+            </button>
+            <h1 class="main-title">Monasteries</h1>
+        </header>
+
+        <div class="monasteries-grid">
+            <!-- Rumtek Monastery - Now clickable -->
+            <div class="monastery-item" onclick="openMonasteryPage('rumtek')">
+                <div class="monastery-image">
+                    <img src="../images/explore_background.webp" alt="Rumtek Monastery" />       
+                </div>
+                <div class="monastery-content">
+                    <h3>Rumtek Monastery</h3>
+                    <p>Rumtek Monastery, also known as Dharma Chakra Centre, is one of the most important monasteries in Sikkim and holds great importance in Tibetan Buddhism. It serves as the main seat of the Karma Kagyu lineage, one of the four major schools of Tibetan Buddhism.</p>
+                    <div class="monastery-details">
+                        <span class="location">East Sikkim</span>
+                        <span class="type">Buddhist Monastery</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other monasteries - Add onclick when you create their pages -->
+            <div class="monastery-item" onclick="openMonasteryPage('pemayangtse')">
+                <div class="monastery-image">
+                    <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Pemayangtse Monastery">
+                </div>
+                <div class="monastery-content">
+                    <h3>Pemayangtse Monastery</h3>
+                    <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+                    <div class="monastery-details">
+                        <span class="location">West Sikkim</span>
+                        <span class="type">Nyingma Monastery</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="monastery-item" onclick="openMonasteryPage('enche')">
+                <div class="monastery-image">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Enchey Monastery">
+                </div>
+                <div class="monastery-content">
+                    <h3>Enche Monastery</h3>
+                    <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate.</p>
+                    <div class="monastery-details">
+                        <span class="location">East Sikkim</span>
+                        <span class="type">Nyingma Monastery</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="monastery-item" onclick="openMonasteryPage('phodong')">
+                <div class="monastery-image">
+                    <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Tashiding Monastery">
+                </div>
+                <div class="monastery-content">
+                    <h3>Phodong Monastery</h3>
+                    <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est.</p>
+                    <div class="monastery-details">
+                        <span class="location">West Sikkim</span>
+                        <span class="type">Sacred Monastery</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="monastery-item" onclick="openMonasteryPage('tashiding')">
+                <div class="monastery-image">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Dubdi Monastery">
+                </div>
+                <div class="monastery-content">
+                    <h3>Tashiding Monastery</h3>
+                    <p>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit.</p>
+                    <div class="monastery-details">
+                        <span class="location">West Sikkim</span>
+                        <span class="type">First Monastery</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="monastery-item" onclick="openMonasteryPage('lachen')">
+                <div class="monastery-image">
+                    <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Phensang Monastery">
+                </div>
+                <div class="monastery-content">
+                    <h3>Lachen Monastery</h3>
+                    <p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+                    <div class="monastery-details">
+                        <span class="location">North Sikkim</span>
+                        <span class="type">Mountain Monastery</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="monastery-item" onclick="openMonasteryPage('lachung')">
+                <div class="monastery-image">
+                    <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Phensang Monastery">
+                </div>
+                <div class="monastery-content">
+                    <h3>Lachung Monastery</h3>
+                    <p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+                    <div class="monastery-details">
+                        <span class="location">North Sikkim</span>
+                        <span class="type">Mountain Monastery</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="monastery-item" onclick="openMonasteryPage('mangbrue')">
+                <div class="monastery-image">
+                    <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Phensang Monastery">
+                </div>
+                <div class="monastery-content">
+                    <h3>Mangbrue Monastery</h3>
+                    <p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+                    <div class="monastery-details">
+                        <span class="location">North Sikkim</span>
+                        <span class="type">Mountain Monastery</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="monastery-item" onclick="openMonasteryPage('gurudongmar')">
+                <div class="monastery-image">
+                    <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Phensang Monastery">
+                </div>
+                <div class="monastery-content">
+                    <h3>Gurudongmar Monastery</h3>
+                    <p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+                    <div class="monastery-details">
+                        <span class="location">North Sikkim</span>
+                        <span class="type">Mountain Monastery</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="monastery-item" onclick="openMonasteryPage('bermiok')">
+                <div class="monastery-image">
+                    <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Phensang Monastery">
+                </div>
+                <div class="monastery-content">
+                    <h3>Bermiok Monastery</h3>
+                    <p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+                    <div class="monastery-details">
+                        <span class="location">North Sikkim</span>
+                        <span class="type">Mountain Monastery</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add this JavaScript at the bottom -->
+    <script>
+        function openMonasteryPage(monasteryName) {
+    // Define the file paths for each monastery based on your folder structure
+    const monasteryPages = {
+        'rumtek': 'rumtek/rumtek.html',
+        'pemayangtse': 'pemayangtse/pemayangtse.html',
+        'enche': 'enche/enche.html',
+        'phodong': 'phodong/phodong.html',
+        'tashiding': 'tashiding/tashiding.html',
+        'lachen': 'lachen/lachen.html',
+        'lachung': 'lachung/lachung.html',
+        'mangbrue': 'mangbrue/mangbrue.html',
+        'gurudongmar': 'gurudongmar/gurudongmar.html',
+        'bermiok': 'bermiok/bermiok.html',
+    };
+    
+    // Navigate to the monastery page
+    if (monasteryPages[monasteryName]) {
+        window.location.href = monasteryPages[monasteryName];
+    } else {
+        // If page doesn't exist yet, show a message
+        alert(`${monasteryName} monastery page is coming soon!`);
+    }
+}
+    </script>
+</body>
+</html>
